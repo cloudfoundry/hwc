@@ -3,8 +3,8 @@ module code.cloudfoundry.org/hwc
 go 1.26.0
 
 require (
-	github.com/cloudfoundry-community/go-cfenv v1.25.0
-	github.com/onsi/ginkgo/v2 v2.34.0
+	github.com/cloudfoundry-community/go-cfenv v1.25.1
+	github.com/onsi/ginkgo/v2 v2.35.0
 	github.com/onsi/gomega v1.44.0
 )
 
@@ -14,7 +14,7 @@ require (
 	github.com/go-task/slim-sprig/v3 v3.0.0 // indirect
 	github.com/go-viper/mapstructure/v2 v2.5.0 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
-	github.com/google/pprof v0.0.0-20261111200114-fac431ef4d26 // indirect
+	github.com/google/pprof v0.0.0-20261118010117-084b33a85f63 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/mod v0.43.0 // indirect
 	golang.org/x/net v0.63.0 // indirect
